@@ -21,7 +21,10 @@ public partial class ReminderPopupComponent
     private async Task CloseAsync()
     {
         PrivateClose();
-        await Pop!.ClosedAsync?.Invoke()!;
+        if (Pop.ClosedAsync is { } closed)
+        {
+            await closed();
+        }
     }
     private async Task SnoozeAsync()
     {

@@ -3,13 +3,8 @@
     <div>Media is null</div>
     return;
 }
-@if (Media.ScreenOrientation == EnumScreenOrientation.Portrait)
+@if (!Container.SupportsSnooze)
 {
-    if (Container.SupportsSnooze)
-    {
-        <div>I don't think that portraits is supposed to support snoozing</div>
-        return;
-    }
     <div class="containerportrait">
         @Container.Message
     </div>
@@ -20,9 +15,9 @@
     </div>
     return;
 }
-@if (Container.SupportsSnooze == false)
+@if (Media.ScreenOrientation == EnumScreenOrientation.Portrait)
 {
-    <div>For landscapes, should allow snoozing.  If wrong, rethink</div>
+    <div>I don't think that portraits is supposed to support snoozing</div>
     return;
 }
 <GridContainer Columns="6fr 4fr" Rows="1fr auto">
