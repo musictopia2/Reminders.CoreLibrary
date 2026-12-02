@@ -4,7 +4,6 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>9.0.1</Version>
     <FeedType>Public</FeedType>
     <StaticWebAssetBasePath>_content/Reminders.CoreLibrary</StaticWebAssetBasePath>
     <PackageId>Musictopia2.Reminders.CoreLibrary</PackageId>
@@ -14,9 +13,9 @@
     <SupportedPlatform Include="browser" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Musictopia2.AdoNetHelpersGenerators" Version="1.0.1" PrivateAssets="all" />
-    <PackageReference Include="Musictopia2.CommonBasicLibraries" Version="11.0.1" />
-    <PackageReference Include="Musictopia2.BasicBlazorLibrary" Version="11.0.1" />
+    <PackageReference Include="Musictopia2.AdoNetHelpersGenerators" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="Musictopia2.CommonBasicLibraries" Version="11.0.16" />
+    <PackageReference Include="Musictopia2.BasicBlazorLibrary" Version="11.0.6" />
   </ItemGroup>
   <ItemGroup>
     <Using Remove="System.Threading" />
